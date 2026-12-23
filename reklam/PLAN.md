@@ -3,7 +3,12 @@ Hesap act_2059209718298143 · Sayfa Viracasa 1291284980735421 · Pixel 194370470
 Engel (23 Ara): FA_PAYMENT_METHOD_INVALID / UNSETTLED → oluşturma bile reddediliyor.
 
 Kampanya: "ViraCasa | Taraftar Kapı LED | Satış" OUTCOME_SALES, ABO, PAUSED
-Ad set: "Taraftar | TR 18-55 | Adv+" 200 TL/gün, TR, 18-55, tüm cinsiyet, Advantage+ kitle, otomatik yerleşim
+Ad set'ler (23 Ara Ayhan onayı — 4 set karşılaştırma, hepsi PAUSED kurulacak):
+ 1. Süper Lig — 150 TL/gün — TR, ilgi: Süper Lig 6003588267873 + spor kulübü 6003493479631 + Avrupa futbol takımları 6803643265150 — reklamlar: FB, BJK, TS, MONTAJ
+ 2. Galatasaray — 100 TL/gün — TR, ilgi: Galatasaray SK 6002996685044 — reklamlar: GS, MONTAJ
+ 3. Amedspor — 50 TL/gün — Diyarbakır, Batman, Mardin, Şanlıurfa, Siirt, Bingöl, Muş, Şırnak — reklamlar: AMED, MONTAJ
+ 4. Geniş Adv+ — 150 TL/gün — TR 18-55 kadın+erkek, Advantage+ kitle açık — reklamlar: MONTAJ + 5 takım
+ (1-3: 18-55, kadın+erkek, Advantage+ kapalı ki ilgi alanı sınırı korunsun)
 Link: https://ayhandigify.github.io/taraftar/5-takim.html (DNS gelince taraftar.viracasa.com'a kendiliğinden yönlenir)
 url_tags: utm_source=facebook&utm_medium=paid&utm_campaign=taraftar_kapi_led&utm_content={{ad.name}}
 
