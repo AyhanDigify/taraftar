@@ -149,7 +149,14 @@ footer a{color:var(--mut)}
 .hero2{text-align:center;padding:30px 0 40px;position:relative;overflow:hidden}
 .hero2:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 30%,rgba(255,179,0,.18),transparent 70%)}
 .hero2 .wrap{position:relative}
-.hero2 h1{font-size:clamp(44px,7vw,88px);margin:16px 0 12px}
+.hero2 h1{font-size:clamp(42px,5.6vw,80px);margin:16px 0 12px}
+.h2g{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;text-align:left}
+.h2g>*{min-width:0}
+.hero2 .h2g .lead{margin:0}.hero2 .h2g .price,.hero2 .h2g .logos,.hero2 .h2g .trust{justify-content:flex-start}
+.hv{position:relative;justify-self:center;width:min(400px,100%);aspect-ratio:3/4;border-radius:28px;overflow:hidden;border:5px solid #1b1d25;box-shadow:0 40px 90px -20px rgba(0,0,0,.9),0 0 90px -10px rgba(255,179,0,.45)}
+.hv video{width:100%;height:100%;object-fit:cover}
+.hv .tag{position:absolute;left:12px;top:12px;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);font-size:12px;font-weight:700;padding:6px 10px;border-radius:99px}
+@media(max-width:900px){.h2g{grid-template-columns:1fr;text-align:center}.hv{order:-1;width:min(300px,80vw)}.hero2 .h2g .lead{margin:0 auto}.hero2 .h2g .price,.hero2 .h2g .logos,.hero2 .h2g .trust{justify-content:center}}
 .hero2 h1 em{font-style:normal;color:#ffb300}
 .hero2 .lead{margin:0 auto}
 .hero2 .price{justify-content:center}
@@ -179,7 +186,7 @@ footer a{color:var(--mut)}
 @media(max-width:900px){
  .tg,.tsec.r .tg{grid-template-columns:1fr 1fr}.vid{grid-row:span 1}.tsec.r .tg .vid{order:0}
  .tg .buyc{grid-column:1/-1}.tg .ph{display:none}
- .logos a{width:62px}.logos img{width:62px;height:62px}
+ .logos{gap:6px}.logos a{width:64px;font-size:10px}.logos img{width:62px;height:62px}
 }
 </style>
 </head>
@@ -187,14 +194,16 @@ footer a{color:var(--mut)}
 <div class="bar" style="background:linear-gradient(90deg,#b71c1c,#5d0a0a)">🎄 Yılbaşına özel: <b>Sepette ekstra %15 web indirimi</b> · 1.000 ₺ üzeri <b>ücretsiz kargo</b></div>
 <header class="top"><a class="logo" href="https://viracasa.com">VIRACASA<span>TARAFTAR</span></a><a class="mini" href="#takimlar">5 takım →</a></header>
 
-<section class="hero2"><div class="wrap">
+<section class="hero2"><div class="wrap h2g"><div>
  <span class="kicker"><i></i> Yeni · Taraftarların favorisi</span>
- <h1 class="disp">Kapını aç,<br><em>takımın</em> asfaltta parlasın.</h1>
+ <h1 class="disp">Kapını aç,<br><em>takımın</em><br>asfaltta parlasın.</h1>
  <p class="lead">Sensörlü kapı altı logo projektörü. Kapıyı açtığın an armanı yere yansıtır, kapanınca söner. Matkap yok, kablo yok — <b>yapıştır, bitti.</b></p>
  <div class="logos" id="logos"></div>
  <div class="price"><span class="now">1.399 ₺</span><span class="old">1.749,90 ₺</span><span class="save">%20 İNDİRİM</span></div>
  <p class="extra">Sepette ekstra %15 ile <b>1.189 ₺</b> · 2'li set (sağ + sol kapı)</p>
- <div class="trust" style="justify-content:center"><span>Ücretsiz kargo</span><span>Güvenli ödeme</span><span>14 gün iade</span><span>Her araca uyar</span></div>
+ <div class="trust"><span>Ücretsiz kargo</span><span>Güvenli ödeme</span><span>14 gün iade</span><span>Her araca uyar</span></div>
+ </div>
+ <div class="hv"><video src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline preload="auto"></video><span class="tag">● Gerçek çekim · kapıyı aç, logo yansısın</span></div>
 </div></section>
 
 <div id="takimlar"></div>
